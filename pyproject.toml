@@ -1,0 +1,34 @@
+[project]
+name = "bilibili-watermark-remover"
+version = "0.3.0"
+description = "哔哩哔哩漫画去水印工具（Python / uv · 智能增强版）"
+readme = "README.md"
+authors = [
+    { name = "lllll081926i", email = "lllll081926@outlook.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "numpy>=2.5.1",
+    "pillow>=12.3.0",
+    "rich>=15.0.0",
+    "typer>=0.27.0",
+]
+
+[project.scripts]
+bili-wm = "bilibili_watermark_remover.cli:app"
+
+[build-system]
+requires = ["uv_build>=0.9.26,<0.10.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "ruff>=0.16.0",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]

@@ -1,0 +1,61 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+.eggs/
+build/
+dist/
+wheels/
+*.whl
+pip-wheel-metadata/
+share/python-wheels/
+
+# ---- Virtual env / package managers ----
+.venv/
+venv/
+ENV/
+env/
+.uv/
+# uv.lock 保留进仓库，便于可复现安装
+
+# ---- Tools / IDE / OS ----
+.ruff_cache/
+.mypy_cache/
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---- Runtime outputs (本工具生成，勿提交) ----
+# 背景水印图缓存（项目内 bg-base）
+背景水印图/
+# 去水印输出 / 复核 / 调试预览
+output/
+output_*/
+output_test/
+output_smoke/
+output_selfcheck/
+preview/
+review/
+
+# 临时脚本与本地检查
+_check_ps1.ps1
+*.log
+*.tmp
+
+# 本地环境/密钥（预留）
+.env
+.env.*
+!.env.example
